@@ -60,7 +60,7 @@ var MOTO_ENABLED=true;
 var MOTO_SVG='<svg viewBox="0 0 100 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="24" cy="46" r="11" fill="none" stroke="#7fb0ff" stroke-width="3"/><circle cx="76" cy="46" r="11" fill="none" stroke="#7fb0ff" stroke-width="3"/><path d="M24 46 L40 28 L60 28 L76 46" fill="none" stroke="#f6b800" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 28 L66 16 L76 16" fill="none" stroke="#f6b800" stroke-width="4" stroke-linecap="round"/><rect x="34" y="22" width="18" height="6" rx="3" fill="#f6b800"/><circle cx="24" cy="46" r="3" fill="#7fb0ff"/><circle cx="76" cy="46" r="3" fill="#7fb0ff"/></svg>';
 function rideCards(){
  var msg="عايز مشوار موتوسيكل جوه ملوي";
- var inner=MOTO_SVG+'<span><b>موتوسيكل</b><small>مشاوير جوه ملوي بس</small><br>'+(MOTO_ENABLED?'':'<span class="ride-soon">قريبًا بعد التراخيص والتأمين</span>')+'</span>';
+ var inner=MOTO_SVG+'<span><b>موتوسيكل</b><small>مشاوير جوه ملوي بس</small><br><span style="display:inline-block;margin-top:4px;font-weight:800;font-size:16px;color:#fff">أي مشوار جوه ملوي 15 جنيه</span><br>'+(MOTO_ENABLED?'':'<span class="ride-soon">قريبًا بعد التراخيص والتأمين</span>')+'</span>';
  document.getElementById("ride-cards").innerHTML=MOTO_ENABLED
   ?'<a class="ride-card" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">'+inner+'</a>'
   :'<div class="ride-card is-off" aria-disabled="true">'+inner+'</div>';
